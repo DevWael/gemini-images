@@ -1,0 +1,18 @@
+/**
+ * Admin Styles
+ *
+ * @package Gemini_Images
+ */
+
+.gemini-images-settings {
+    max-width: 800px;
+}
+
+.gemini-images-settings .form-table th {
+    width: 200px;
+}
+
+.gemini-images-settings .form-table td {
+    padding: 15px 10px;
+}
+

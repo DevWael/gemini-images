@@ -1,0 +1,54 @@
+/**
+ * Classic Editor Styles
+ *
+ * @package Gemini_Images
+ */
+
+#gemini-images-classic-editor {
+    padding: 10px 0;
+}
+
+#gemini-images-classic-editor label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#gemini-images-classic-editor textarea,
+#gemini-images-classic-editor select {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+#gemini-images-classic-editor #gemini-generate-btn {
+    width: 100%;
+}
+
+#gemini-images-classic-editor #gemini-preview {
+    margin-top: 15px;
+}
+
+#gemini-images-classic-editor #gemini-preview img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 5px;
+    background: #fff;
+}
+
+#gemini-images-classic-editor #gemini-caption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #666;
+}
+
+#gemini-images-classic-editor #gemini-loading {
+    margin-top: 15px;
+    color: #666;
+}
+
+#gemini-images-classic-editor #gemini-error {
+    margin-top: 15px;
+    color: #dc3232;
+    font-weight: 600;
+}
+

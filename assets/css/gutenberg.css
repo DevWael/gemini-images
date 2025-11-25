@@ -1,0 +1,23 @@
+/**
+ * Gutenberg Editor Styles
+ *
+ * @package Gemini_Images
+ */
+
+.gemini-images-panel {
+    padding: 16px;
+}
+
+.gemini-images-panel img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 5px;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.gemini-images-panel .components-spinner {
+    margin-right: 8px;
+}
+
